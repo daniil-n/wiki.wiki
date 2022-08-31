@@ -1,5 +1,3 @@
-# GIT. Полезные материалы
-
 ## Интерактивные тренажеры
 * [learngitbranching.js.org](https://learngitbranching.js.org/)
 
