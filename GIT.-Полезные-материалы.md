@@ -1,6 +1,13 @@
+## Документация
+* [Official GIT documentation and other materials](https://git-scm.com/doc)
+
+## Шпаргалки
+* [GitHub Cheat Sheet](https://training.github.com/downloads/ru/github-git-cheat-sheet/)
+* [Cheat Sheet](https://ndpsoftware.com/git-cheatsheet.html)
+
 ## Интерактивные тренажеры
-* [learngitbranching.js.org](https://learngitbranching.js.org/)
+* [Learn git branching](https://learngitbranching.js.org/)
 
 ## Литература
-* [Pro GIT](https://git-scm.com/book/ru/v2)
+* [Pro GIT (RUS)](https://git-scm.com/book/ru/v2)
 * [GitHoTo (Rus)](https://githowto.com/ru)
