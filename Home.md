@@ -4,6 +4,7 @@
 * [[GIT. Шпаргалка]]
 
 ### Terraform
+* [[Terraform. Установка]]
 
 ### Ansible
 
