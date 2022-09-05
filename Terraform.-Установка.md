@@ -48,3 +48,7 @@ terraform -install-autocomplete
 touch ~/.zshrc
 terraform -install-autocomplete
 ```
+---
+
+# Ссылки
+* [HashiCorp. Tutorial](https://learn.hashicorp.com/tutorials/terraform/install-cli)
