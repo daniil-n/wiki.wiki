@@ -9,6 +9,7 @@
   * [[Terraform. Atom. Terraform_fmt error]]
 
 # Ansible
+* [[Ansible. Полезные ссылки]]
 
 # Development
 
