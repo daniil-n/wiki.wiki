@@ -5,6 +5,7 @@
 
 ### Terraform
 * [[Terraform. Установка]]
+* [[Terraform. Atom. Terraform_fmt error]]
 
 ### Ansible
 
