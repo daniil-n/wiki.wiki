@@ -1,24 +1,25 @@
-### GIT
+# GIT
 * [[GIT. Полезные материалы]]
 * [[GIT. Управление удаленными репозиториями]]
 * [[GIT. Шпаргалка]]
 
-### Terraform
+# Terraform
 * [[Terraform. Установка]]
-* [[Terraform. Atom. Terraform_fmt error]]
+  ## Troubleshooting
+  * [[Terraform. Atom. Terraform_fmt error]]
 
-### Ansible
+# Ansible
 
-### Development
+# Development
 
-### QA
+# QA
 
-### CI/CD
+# CI/CD
 
-### Docker
+# Docker
 
-### Kubernetes
+# Kubernetes
 
-### GoLang
+# GoLang
 
-### Python
+# Python
