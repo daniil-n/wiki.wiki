@@ -1,5 +1,7 @@
 # Linux
-  ## Basics
+* ## Basics
+
+
 
 # GIT
 * [[GIT. Полезные материалы]]
