@@ -1,3 +1,5 @@
+## if ... fi
+
 ### Обобщенный синтаксис оператора if 
 ```bash
 if ANY_COMMAND1; then
@@ -38,6 +40,7 @@ fi
 
 ***
 
+## case ... esac
 ### Обобщенный синтаксис оператора case
 ```bash
 case $variable in
