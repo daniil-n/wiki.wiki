@@ -36,3 +36,4 @@
 # GoLang
 
 # Python
+* [[Python. Шпаргалки]]
