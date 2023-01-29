@@ -5,7 +5,7 @@
 # BASH
 * [[Bash. Условные операторы]]
 * [[Bash. Циклы]]
-* [[Bash. Обработка текста ]]
+* [[Bash. sort / uniq / wc / cut / tr / tee ]]
 * [[Bash. sed]]
 
 # GIT
