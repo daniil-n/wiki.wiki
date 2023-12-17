@@ -37,4 +37,4 @@
 
 # Python
 * [[Python. Шпаргалки]]
-* [[Python. Сравнить два файла. Вывести разницу]]
+* [[Python. Compare two files. Print the difference]]
