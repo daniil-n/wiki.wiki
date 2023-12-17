@@ -1,10 +1,6 @@
 ```python
-with open("file1.txt") as file:
-    array_one = [row.strip() for row in file]
-
-with open("file2.txt") as file:
-    array_two = [row.strip() for row in file]
-
+with open("file1.txt") as file1, open("file2.txt") as file2:
+    array_one, array_two = [row.strip() for row in file1], [row.strip() for row in file2]
 
 diff = list(set(array_one) ^ set(array_two)) # XOR
 diff.sort()
