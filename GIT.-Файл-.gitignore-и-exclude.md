@@ -1,18 +1,27 @@
 # .gitignore
 В корне репозитория создаем файл .gitignore
+
 ```gitignore
 # комментарий
 
-# игнорирование директории
-/folder_name/
+# игнорировать файлы с расширением .txt в корне репозитория
+/*.txt
 
-# игнорирование файлов по расширению
-*.log
+# игнорировать все файлы с расширением .log, кроме sample.log
+*.log 
+!sample.log
+
+# игнорировать директорию "useless" и ее содержимой
+useless/ 
 ```
 
 ```
 git help gitignore
 ```
+
+Полезные ссылки:
+* [gitignore.io](https://gitignore.io)
+* [gitignore documentatio](https://git-scm.com/docs/gitignore)
 
 # exclude
 Расположение файла:
