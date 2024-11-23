@@ -14,7 +14,7 @@ git log --until=2.weeks        # Список коммитов, сделанны
 git log --before="2024-01-01"  # before является синонимом until
  
 git log --author="Daniil Nareika"    # Вывести только коммиты, которые были сделаны указанным пользователем
-git log -S<stirng>             # Показать только коммиты, в которых изменение в коде повлекло за собой добавление ил удаление указанной строки
+git log -S <stirng>             # Показать только коммиты, в которых изменение в коде повлекло за собой добавление ил удаление указанной строки
 git log --oneline              # Список коммитов с хэшем (короткое число)
 ```
 
@@ -58,6 +58,10 @@ git log --pretty=oneline --since='5 minutes ago'
 git log --pretty=oneline --until='5 minutes ago'
 git log --pretty=oneline --author=<your name>
 git log --pretty=oneline --all
+# день.месяц.год часы:минуты (Имя Автора) Сообщение коммита [короткий хэш] 
+# Пример: 
+# 02.01.2024 10:30 (Joe Dawn) Initial commit [85r98c3];
+git log --pretty=format:"%ad (%an) %s [%h]" --date=format:"%d.%m.%Y %H:%M" --author="Joe Dawn" --after="2024-01-01"
 ```
 
 ```bash
