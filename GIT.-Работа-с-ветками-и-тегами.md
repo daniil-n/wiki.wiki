@@ -30,6 +30,18 @@ git branch -d develop   # удаление ветки develop (выдаст пр
 git branch -D develop   # принудительное удаление ветки develop 
 ```
 
+## Слияние веток
+
+```bash
+git checkout master     # переключаемся на ветку, в которую хотим вмержить изменения
+git merge develop -m "Merge develop tree" 
+git branch -d develop   # удаляем ненужную ветку
+```
+
+```bash
+git cat-file -p <hash>   # посмотреть родительские ветки коммита
+```
+
 # Теги
 
 ```bash
