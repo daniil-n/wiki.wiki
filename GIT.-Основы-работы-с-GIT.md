@@ -31,6 +31,8 @@ git config --global user.email "john@doe.com"
 git config --global core.editor vim
 git config --global color.ui auto
 git config --global alias.st 'status'
+
+git config --global merge.conflictstyle diff3
 ```
 
 * Подробнее:
