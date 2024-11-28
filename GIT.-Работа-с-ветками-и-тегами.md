@@ -37,6 +37,12 @@ git checkout master     # переключаемся на ветку, в кот�
 git merge develop -m "Merge develop tree" 
 git branch -d develop   # удаляем ненужную ветку
 ```
+```bash
+git merge --abort       # отмена слияния веток
+```
+```bash
+git mergetool           # вызов графического редактора для решения конфликтов слияния
+```
 
 ```bash
 git cat-file -p <hash>   # посмотреть родительские ветки коммита
