@@ -65,6 +65,8 @@ git rebase <имя_ветки_куда_перебазируем>
 git reset --hard <хеш_старой_вершины_ветки>   # отменить перебазирование
 ```
 
+* [Золотое правило и другие основы rebase](https://cloud.vk.com/blog/rukovodstvo-po-git-zolotoe-pravilo-i-drugie-osnovy-rebase/)
+
 # Теги
 
 ```bash
