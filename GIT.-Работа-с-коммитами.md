@@ -116,6 +116,22 @@ git commit -m "Merge commits"
 ```
 <img src="https://github.com/user-attachments/assets/1c61a781-2645-4092-b590-b57a5dffeb79" width="500">
 
+# Перенос коммитов
+
+```bash
+git cherry-pick <хеш_коммита>
+```
+```bash
+git cherry-pick f04346r fcca68r     # перенести указанные коммиты в текущую ветку
+git cherry-pick f04346r^..fcca68r   # перенести диапазон коммитов (включая f04346r) в текущую ветку
+```
+```bash
+git cherry-pick -e <хеш_коммита>   # (или -edit) — изменить сообщение коммита по умолчанию
+git cherry-pick -n <хеш_коммита>   # (или -no-commit) — копирует только изменения, без самих коммитов
+
+```
+
+
 ***
 
 # Полезные ссылки
