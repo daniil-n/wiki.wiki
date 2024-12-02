@@ -1,3 +1,10 @@
+# Создание коммита
+
+```bash
+git add . 
+git commit -m "Initial commit"
+```
+
 # Изменение коммитов
 ## Изменить последний коммит
 
@@ -41,6 +48,72 @@ git reflog --all           # Вывести все указатели на ко�
 git reset --hard 70f130r   # Указываем хэш удаленного коммита к которому хотим вернуться
 ```
 
+# Объединение коммитов
+## С помощью `rebase`
+
+```console
+$ git log --oneline
+
+12dd94r (HEAD -> dev) Add .gitignore
+386149r Fix
+2815b2r Fix
+9d33fer Edit README again
+c98932r Edit README
+4742f8r (master) Initial commit
+```
+
+```bash
+git rebase -i HEAD~5   # интерактивный режим для работы с последними 5 коммитами
+# или
+git rebase -i <commit_hash>
+```
+```console
+pick   c98932r Edit README
+squash 9d33fer Edit README again
+squash 2815b2r Fix
+squash 386149r Fix
+pick   12dd94r Add .gitignore
+```
+| Опции | Значение |
+| --- | --- |
+| **pick** | Коммит должен остаться |
+| **squash** | Объеденить указанный коммит с предыдущим |
+| **fixup** | То же, что и `squash`, но без ввода текста нового коммита |
+| **reword** | Изменить сообщение коммита, не склеивая его |
+| **drop** | Удалить коммит |
+
+```console
+$ git log --oneline
+
+367cafr (HEAD -> dev) Add .gitignore
+ca6484r Edit README
+4742f8r (master) Initial commit
+```
+
+<img src="https://github.com/user-attachments/assets/f274ee45-0233-4d2e-a2ba-5c7607786336" width="500">
+
+## С помощью `reset`
+
+```bash
+git reset --soft HEAD~5
+git commit -m "Reset commits"
+```
+<img src="https://github.com/user-attachments/assets/169b55b3-da5e-43ba-9a91-806cc7f31bc2" width="500">
+
+## С помощью `merge`
+
+```console
+$ git branch
+
+  dev
+* master
+```
+```bash
+git merge --squash dev
+git commit -m "Merge commits"
+```
+<img src="https://github.com/user-attachments/assets/1c61a781-2645-4092-b590-b57a5dffeb79" width="500">
+
 ***
 
 # Полезные ссылки
@@ -48,3 +121,4 @@ git reset --hard 70f130r   # Указываем хэш удаленного ко
 * [Git изнутри - Обслуживание репозитория и восстановление данных](https://git-scm.com/book/ru/v2/Git-изнутри-Обслуживание-репозитория-и-восстановление-данных)
 * [Инструменты Git - Раскрытие тайн reset](https://git-scm.com/book/ru/v2/Инструменты-Git-Раскрытие-тайн-reset)
 * [Gitrevisions](https://git-scm.com/docs/gitrevisions)
+* [Инструменты Git - Перезапись истории](https://git-scm.com/book/ru/v2/Инструменты-Git-Перезапись-истории)
