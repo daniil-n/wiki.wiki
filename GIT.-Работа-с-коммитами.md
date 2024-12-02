@@ -66,6 +66,8 @@ c98932r Edit README
 git rebase -i HEAD~5   # интерактивный режим для работы с последними 5 коммитами
 # или
 git rebase -i <commit_hash>
+# или
+git rebase -i -- root  # интерактивный режим для работы со всеми доступными коммитами
 ```
 ```console
 pick   c98932r Edit README
