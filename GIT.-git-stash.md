@@ -37,4 +37,4 @@ git stash branch <имя_новой_ветки> <ссылка_на_стэш>   #
 ## Полезные материалы:
 
 * [Инструменты Git - Припрятывание и очистка](https://git-scm.com/book/ru/v2/Инструменты-Git-Припрятывание-и-очистка)
-[Принцип работы команды git stash ](https://www.atlassian.com/ru/git/tutorials/saving-changes/git-stash#how-git-stash-works)
+* [Принцип работы команды git stash ](https://www.atlassian.com/ru/git/tutorials/saving-changes/git-stash#how-git-stash-works)
