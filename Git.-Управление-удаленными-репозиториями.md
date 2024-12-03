@@ -19,20 +19,23 @@ git clone file:///home/username/project myrepo
 ## Добавление удалённых репозиториев 
 
 ```bash
+# по умолчанию новому репозиторию присваивается имя origin  
+git remote add https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git
+
+# но можно задать своё (new_repo)
 git remote add new_repo https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git
 ```
 
 ## Просмотр удалённых репозиториев
 
-```bash
-git clone https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git
-cd gitlab-examples.gitlab.io/
-```
 ```console
 $ git remote
+new_repo
 origin
 
 $ git remote -v
+new_repo        https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (fetch)
+new_repo        https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (push)
 origin  https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (fetch)
 origin  https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (push)
 ```
@@ -40,5 +43,5 @@ origin  https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (push)
 ## Удаление подключенных репозиториев
 
 ```bash
-git rm origin
+git rm new_repo
 ```
