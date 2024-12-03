@@ -53,4 +53,5 @@ $ git log --oneline --graph stash@{0}   # неотслеживаемые фай�
 |/
 * e8f9e8r (HEAD -> master) Initial commit
 ```
-В указанном примере неотслеживаемые файлы были сохранены в коммите `6569f4r untracked files on master: e8f9e8f Initial commit`
+В указанном примере неотслеживаемые файлы были сохранены в коммите 
+`6569f4r untracked files on master: e8f9e8f Initial commit`
