@@ -39,9 +39,43 @@ new_repo        https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git
 origin  https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (fetch)
 origin  https://gitlab.com/gitlab-examples/gitlab-examples.gitlab.io.git (push)
 ```
+* **fetch** – откуда получать изменения;
+* **push** – куда загружать изменения.
 
 ## Удаление подключенных репозиториев
 
 ```bash
 git rm new_repo
 ```
+
+## Получение и отправка изменений
+
+```bash
+git pull    # получить изменения и применить их
+
+git fetch   # получить изменения, но не применять
+git merge   # применить
+```
+`git pull` является комбинацией команд `git fetch` и `git merge`.
+
+### Отправка
+```bash
+git push          # отправка текущей ветки 
+git push --all    # отправка всех веток 
+git push --tags   # отправка тегов
+```
+
+Возможные ошибки:
+```console
+$ git push
+
+fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+```
+```bash
+git push --set-upstream origin master
+```
+
+
