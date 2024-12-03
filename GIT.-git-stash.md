@@ -4,9 +4,9 @@
 git stash push   # добавить отложенную запись
 git stash        # короткая форма, push добавляется по умолчанию
 
-git stash push -m "Edit README and hello.py file"     # добавить отложенное изменение с сообщением
-git stash push -m "Edit README and hello.py file" -u  # добавить в отложенное изменение неотслеживаемые (новые) файлы
-git stash push -m "Edit README and hello.py file" -a  # добавить в отложенное изменение игнорируемые (описанные в .gitignore) файлы
+git stash push -m "New stash commit"     # добавить отложенное изменение с сообщением
+git stash push -m "New stash commit" -u  # добавить в отложенное изменение неотслеживаемые (новые) файлы
+git stash push -m "New stash commit" -a  # добавить в отложенное изменение игнорируемые (описанные в .gitignore) файлы
 ```
 
 ## Просмотр отложенных изменений
@@ -14,7 +14,7 @@ git stash push -m "Edit README and hello.py file" -a  # добавить в от
 ```console
 $ git stash list   # вывести список сохраненных отложенных изменений
 
-stash@{0}: On master: Edit README and hello.py file
+stash@{0}: On master: New stash commit
 stash@{1}: WIP on master: e8f9e8r Initial commit
 stash@{2}: WIP on master: e8f9e8r Initial commit
 ```
@@ -39,14 +39,14 @@ git stash -u                          # создаст отложенный stas
 ```console
 $ git stash list   # вывести список сохраненных отложенных изменений
 
-stash@{0}: On master: Edit README and hello.py file
+stash@{0}: On master: New stash commit
 stash@{1}: WIP on master: e8f9e8r Initial commit
 stash@{2}: WIP on master: e8f9e8r Initial commit
 ```
 ```console
 $ git log --oneline --graph stash@{0}   # неотслеживаемые файлы сохраняются в отдельный коммит, находим его
 
-*-.   ce1386r (refs/stash) WIP on master: e8f9e8f Initial commit
+*-.   ce1386r (refs/stash) WIP on master: e8f9e8r Initial commit
 |\ \
 | | * 6569f4r untracked files on master: e8f9e8f Initial commit
 | * a9dcber index on master: e8f9e8f Initial commit
